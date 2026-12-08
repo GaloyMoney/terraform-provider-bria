@@ -1,6 +1,6 @@
 module github.com/GaloyMoney/terraform-provider-bria
 
-go 1.20
+go 1.26.11
 
 require (
 	github.com/hashicorp/terraform-plugin-docs v0.14.1
